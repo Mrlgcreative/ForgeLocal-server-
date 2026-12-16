@@ -1,0 +1,15 @@
+{
+  "name": "forgelocal-server",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/server",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @forgelocal/server",
+    "build": "npm run build --workspace @forgelocal/server",
+    "start": "npm start --workspace @forgelocal/server",
+    "test": "npm run test --workspace @forgelocal/server"
+  }
+}
